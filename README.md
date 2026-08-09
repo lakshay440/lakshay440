@@ -1,6 +1,6 @@
 # Hi 👋, I'm Lakshay Kumar
 
-### 🚀 Full Stack Developer | CSE Student
+### 🚀 Frontend Developer | CSE Student
 
 I'm a passionate Frontend Developer focused on building scalable web applications, responsive user interfaces, and AI-powered solutions. I enjoy transforming ideas into real-world projects and continuously improving my development and problem-solving skills.
 
