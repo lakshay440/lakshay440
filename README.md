@@ -43,7 +43,7 @@ To leverage my skills in Frontend Development and Artificial Intelligence to bui
 
 📧 Email: [lakshay440@gmail.com](mailto:lakshay440@gmail.com)
 
-💼 LinkedIn: [(https://www.linkedin.com/in/lakshya-rajput-844bb9344)]
+💼 LinkedIn: (https://www.linkedin.com/in/lakshya-rajput-844bb9344)
 
 🌍 India
 
